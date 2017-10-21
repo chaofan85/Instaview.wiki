@@ -4,7 +4,7 @@ Welcome to the Instaview wiki!
 [Instaview Heroku](#)
 * [MVP list](https://github.com/chaofan85/-Instaview/wiki/mvp-list)
 * [Wireframes](https://github.com/chaofan85/-Instaview/wiki/wireframes)
-* Component Hierarchy
+* [Component Hierarchy](https://github.com/chaofan85/-Instaview/wiki/component-hierarchy)
 * Sample State
 * Routes
 * Schema
