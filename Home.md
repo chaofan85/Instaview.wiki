@@ -7,4 +7,4 @@ Welcome to the Instaview wiki!
 * [Component Hierarchy](https://github.com/chaofan85/-Instaview/wiki/component-hierarchy)
 * [Sample State](https://github.com/chaofan85/-Instaview/wiki/sample-state)
 * [Routes](https://github.com/chaofan85/-Instaview/wiki/routes)
-* Schema
+* [Schema](https://github.com/chaofan85/-Instaview/wiki/schema)
