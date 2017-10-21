@@ -2,7 +2,7 @@ Welcome to the Instaview wiki!
 
 # Instaview Proposal
 [Instaview Heroku](#)
-* MVP list
+* [MVP list](https://github.com/chaofan85/-Instaview/wiki/MVP-list)
 * Wireframes
 * Component Hierarchy
 * Sample State
