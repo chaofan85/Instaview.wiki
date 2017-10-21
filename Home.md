@@ -5,6 +5,6 @@ Welcome to the Instaview wiki!
 * [MVP list](https://github.com/chaofan85/-Instaview/wiki/mvp-list)
 * [Wireframes](https://github.com/chaofan85/-Instaview/wiki/wireframes)
 * [Component Hierarchy](https://github.com/chaofan85/-Instaview/wiki/component-hierarchy)
-* Sample State
+* [Sample State](https://github.com/chaofan85/-Instaview/wiki/sample-state)
 * Routes
 * Schema
