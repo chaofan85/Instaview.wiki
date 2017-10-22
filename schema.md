@@ -32,6 +32,9 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
++ `user_id` references `users`
++ `photo_id` references `photos`
+
 ## `follows`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
@@ -40,6 +43,8 @@
 | `followee_id`     | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+
++ `follower_id` and `followee_id` reference `follows`
 
 ## `comments`
 | column name       | data type | details                        |
@@ -50,3 +55,6 @@
 | `author_id`       | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+
++ `photo_id` references `photos`
++ `author_id` references `users`
