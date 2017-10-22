@@ -15,24 +15,31 @@
   * Components
     * _`UserSearchBoxContainer`_ + _`UserSearchIndex`_ + _`NotificationContainer`_ + _`NotificationButton`_
 
+## Photos
+* PhotoIndexContainer + PhotoIndex
+  * Route: `/#/`
+  * State: `photos`, `users`
+  * Components:
+    * `PhotoIndexItem`
+      * State: `photos[:id]`, `users[:id]`, `ui`
+
+* `PhotoFormContainer` + `PhotoForm`
+  * Route: `/#/photos/new`
+  * State: errors.photoForm
+
+* `PhotoShowContainer` + `PhotoShow`
+  * Route: `/#/photos/:photoId`
+  * State: `chirps[:id], `users[:id]`, ui
+
 ## Signup Form
-* `SignupContainer` + `SignupForm`  
-  * Route: /#/signup
-  * State: errors.signup
++ `SignupContainer` + `SignupForm`
+  + Route: `/#/signup`
+  + State: `errors.signup`
 
 ## Session Form
-* SessionFormContainer
-  * SessionForm
-
-## Feed
-* FeedIndexContainer
-  * FeedIndex
-    * FeedIndexItem
-
-## New Post
-(The desktop version doesn't have this feature, so I didn't decided where to put it in the index page.)
-* FeedFormContainer
-  * FeedForm
+* `SessionFormContainer` + `SessionForm`
+  * Route: `/#/login`
+  * State: `errors.session`
 
 ## Followers (Can be used in Following list too)
 * FollowersIndexContainer
