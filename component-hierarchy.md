@@ -1,6 +1,7 @@
 # Component Hierarchy
 
-### (__*Italic: The features on Instagram but not on the MVP list*__)
+### (_Italic: The features on Instagram but not on the MVP list_)
+
 
 ## Functional Component Hierarchy
 * `Root`
@@ -12,13 +13,12 @@
 ## NavBar
 * NavBar 
   * Components
-    * _`SearchBoxContainer`_ + _`SearchBox`_ + _`NotificationContainer`_ + _`NotificationButton`_
-      * State: _`searchResult(?)`_ + _`notification`_
-
+    * _`UserSearchBoxContainer`_ + _`UserSearchIndex`_ + _`NotificationContainer`_ + _`NotificationButton`_
 
 ## Signup Form
-* SignupContainer
-  * SignupForm
+* `SignupContainer` + `SignupForm`  
+  * Route: /#/signup
+  * State: errors.signup
 
 ## Session Form
 * SessionFormContainer
