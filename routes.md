@@ -2,13 +2,16 @@
 
 ## Frontend Routes
 
-* `/` - login, signup, or feed index
+* ~~`/` - login, signup, or feed index~~
+* `/` - photos index
+* `/login` - login form
+* `/signup` - signup form
 * `/:username` -user profile
 * `/:username/followers` -user followers list
 * `/:username/following` -user's following list
 * `/upload` - upload a photo
 * `/photo/:photoId` - photo show
-* `/photo/:photoId/likes` - photo likes list
+* `/photo/:photoId/liked_by` - photo likes list
 
 ---
 
