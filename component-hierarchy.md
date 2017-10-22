@@ -8,9 +8,10 @@
     * Footer
 
 ## NavBar
-* NavBar (_italic: The features on Instagram but not on the MVP list_)
+* NavBar (_Italic: The features on Instagram but not on the MVP list_)
   * Components
-    *
+    * `_SearchBoxContainer_` + `_SearchBox_` + `_NotificationContainer_` + `_NotificationButton_`
+
 
 ## Signup Form
 * SignupContainer
