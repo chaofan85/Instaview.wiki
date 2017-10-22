@@ -12,7 +12,7 @@
 ## NavBar
 * NavBar 
   * Components
-    * `_SearchBoxContainer_` + `_SearchBox_` + `_NotificationContainer_` + `_NotificationButton_`
+    * _`SearchBoxContainer`_ + `_SearchBox_` + `_NotificationContainer_` + `_NotificationButton_`
 
 
 ## Signup Form
