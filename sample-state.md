@@ -102,6 +102,13 @@
     signup: ["Password has to be at least 8 characters"],
     comment: ["Comment can't be blank"]
   }
+  session: {
+    currentUser: {
+      id: 9,
+      username: "star_tracker",
+      profile_picture_url: "/assets/images/profiles/12453.jpg"
+    }
+  }
 }
 
 ```
