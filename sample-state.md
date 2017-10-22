@@ -35,7 +35,7 @@
         username: "Newyorker",
         full_name: "John Jackson",
         email: "jjack@gmail.com",
-        profile_picture_url: "/assets/images/profiles/12453.jpg",
+        image_url: "/assets/images/profiles/12453.jpg",
         follower_ids: [12, 43, 54, 78, 231],
         following_ids: [21, 53, 65, 87, 143],
         followed_by_current_user: false,
@@ -47,7 +47,7 @@
         username: "catlover",
         full_name: "Cindy Lin",
         email: "cindy938@gmail.com",
-        profile_picture_url: "/assets/images/profiles/25123.jpg",
+        image_url: "/assets/images/profiles/25123.jpg",
         follower_ids: [23, 44, 64, 88, 151],
         following_ids: [21, 35, 45, 77, 193],
         followed_by_current_user: true,
@@ -103,7 +103,7 @@
     currentUser: {
       id: 9,
       username: "star_tracker",
-      profile_picture_url: "/assets/images/profiles/12453.jpg"
+      image_url: "/assets/images/profiles/12453.jpg"
     }
   }
 }
