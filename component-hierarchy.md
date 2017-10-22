@@ -1,5 +1,7 @@
 # Component Hierarchy
 
+### (_Italic: The features on Instagram but not on the MVP list_)
+
 ## Functional Component Hierarchy
 * Root
   * App
@@ -8,7 +10,7 @@
     * Footer
 
 ## NavBar
-* NavBar (_Italic: The features on Instagram but not on the MVP list_)
+* NavBar 
   * Components
     * `_SearchBoxContainer_` + `_SearchBox_` + `_NotificationContainer_` + `_NotificationButton_`
 
