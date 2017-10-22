@@ -1,12 +1,11 @@
-# Component Hierarchy
-
-# Instagram Component Hierarchy
+# Functional Component Hierarchy
 
 ## General
-* App
-  * NavBar
-  * FeedPage
-  * Footer
+* Root
+  * App
+    * NavBar
+    * FeedPage
+    * Footer
 
 ## Signup Form
 * SignupContainer
