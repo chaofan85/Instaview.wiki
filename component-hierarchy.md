@@ -54,7 +54,7 @@
   * State: `users[:id].followerIds`
   * Component:
     * `FollowersIndexItemContainer` + `FollowersIndexItem`
-    * State: `follows`
+    * State: `follows[:id]`
 
 ## Following
 * `FollowingIndexContainer` + `FollowingIndex`
@@ -62,12 +62,16 @@
   * State: `users[:id].followingIds`
   * Component:
     * `FollowersIndexItem`
-    * State: `follows`
+    * State: `follows[:id]`
 
 ## Comment
-* CommentContainer
-  * CommentItem
+* `CommentContainer` + `CommentItem`
+  * State: `photos[:photoId].commentIds` 
 
 ## Like
-* LikeContainer
-  * LikeButton
+* LikeIndexContainer + LikeIndex
+  * Route: `/#/:photoId/liked_by`
+  * State: `photos[:id].likeIds`
+  * Components:
+    * `LikeIndexItem`
+      State: `likes[:id]`
