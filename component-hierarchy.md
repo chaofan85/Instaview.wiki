@@ -1,11 +1,16 @@
-# Functional Component Hierarchy
+# Component Hierarchy (
 
-## General
+## Functional Component Hierarchy
 * Root
   * App
     * NavBar
     * FeedPage
     * Footer
+
+## NavBar
+* NavBar
+  * Components
+    *
 
 ## Signup Form
 * SignupContainer
