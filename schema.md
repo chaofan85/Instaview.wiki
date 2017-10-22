@@ -44,7 +44,6 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `follower_id` and `followee_id` reference `follows`
 
 ## `comments`
 | column name       | data type | details                        |
