@@ -94,12 +94,9 @@
       }
     }
   },
-  ui: {
-    /*have not decided*/
-  },
   errors: {
     login: ["Incorrect username/password combination"],
-    signup: ["Password has to be at least 8 characters"],
+    signup: ["Password has to be at least 8 characters", "Username can't be blank", "Email can't be blank"],
     comment: ["Comment can't be blank"]
   }
   session: {
