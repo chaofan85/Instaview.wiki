@@ -29,10 +29,10 @@
 
 * `PhotoShowContainer` + `PhotoShow`
   * Route: `/#/photos/:photoId`
-  * State: `chirps[:id], `users[:id]`, ui
+  * State: `photos[:id], `users[:id]`, ui
 
 * `ProfileIndexContainer` + `PhotoIndex`
-  * Route: `/#/users/:userId
+  * Route: `/#/users/:username
   * State: photos, users
   * Components:
     * `PhotoIndexItem`
@@ -48,15 +48,21 @@
   * Route: `/#/login`
   * State: `errors.session`
 
-## Followers (Can be used in Following list too)
-* FollowersIndexContainer
-  * FollowersIndex
-    * FollowersIndexItem
+## Followers
+* `FollowersIndexContainer` + `FollowersIndex`
+  * Routes: `/#/:username/followers`
+  * State: `users[:id].followerIds`
+  * Component:
+    * `FollowersIndexItemContainer` + `FollowersIndexItem`
+    * State: `follows`
 
 ## Following
-* FollowingIndexContainer
-  * FollowingIndex
-    * FollowingIndexItem
+* `FollowingIndexContainer` + `FollowingIndex`
+  * Routes: `/#/:username/following`
+  * State: `users[:id].followingIds`
+  * Component:
+    * `FollowersIndexItem`
+    * State: `follows`
 
 ## Comment
 * CommentContainer
