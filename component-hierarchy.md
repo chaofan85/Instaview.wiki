@@ -8,7 +8,7 @@
     * Footer
 
 ## NavBar
-* NavBar
+* NavBar (_italic: The features on Instagram but not on the MVP list_)
   * Components
     *
 
