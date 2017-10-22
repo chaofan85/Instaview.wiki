@@ -7,7 +7,7 @@
       1: {
         id: 1,
         image_url: "/assets/images/pics/134534567456235.jpg",
-        description: "A picture of my cute dog!",
+        caption: "A picture of my cute dog!",
         location: "New York City",
         author_id: 30,
         likes: 7,
@@ -19,7 +19,7 @@
       2: {
         id: 2,
         image_url: "/assets/images/pics/235324357456235.jpg",
-        description: "Sunset from Hawaii!",
+        caption: "Sunset from Hawaii!",
         location: "Kailua, Hawaii",
         author_id: 10,
         likes: 9,
