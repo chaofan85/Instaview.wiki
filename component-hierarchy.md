@@ -1,6 +1,6 @@
 # Component Hierarchy
 
-### (_Italic: The features on Instagram but not on the MVP list_)
+### (__*Italic: The features on Instagram but not on the MVP list*__)
 
 ## Functional Component Hierarchy
 * `Root`
