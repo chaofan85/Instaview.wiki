@@ -11,6 +11,7 @@
 ---
 
 ## Photo Index
+###(_correction: 'PhotoItem' should be 'PhotoIndex'_)
 ![photo-index](https://github.com/chaofan85/Instaview/blob/master/docs/index.png)
 
 ---
