@@ -20,8 +20,8 @@
   * Route: `/#/`
   * State: `photos`, `users`
   * Components:
-    * `PhotoIndexItem`
-      * State: `photos[:id]`, `users[:id]`, `ui`
+    * `PhotoIndexItem` + `CommentItem`
+      * State: `photos[:id]`, `users[:id]`, `photos[:photoId].commentIds`,  `ui`
 
 * `PhotoFormContainer` + `PhotoForm`
   * Route: `/#/photos/new`
