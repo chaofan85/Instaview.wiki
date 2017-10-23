@@ -65,8 +65,11 @@
     * State: `follows[:id]`
 
 ## Comment
-* `CommentContainer` + `CommentItem`
+* `CommentIndexContainer` + `CommentIndexItem`
   * State: `photos[:photoId].commentIds`, `comments[:id]`
+
+* `CommentFormContainer` + `CommentForm`
+  * State: `errors.commentForm`
 
 ## Like
 * LikeIndexContainer + LikeIndex
