@@ -27,9 +27,9 @@
   * Route: `/#/photos/new`
   * State: errors.photoForm
 
-* `PhotoShowContainer` + `PhotoShow`
+* `PhotoShowContainer` + `PhotoShow` + `CommentItem`
   * Route: `/#/photos/:photoId`
-  * State: `photos[:id], `users[:id]`, ui
+  * State: `photos[:id], `users[:id]`, `photos[:photoId].commentIds`, `comments[:id]`, ui
 
 * `ProfileIndexContainer` + `PhotoIndex`
   * Route: `/#/users/:username
