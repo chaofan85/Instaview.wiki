@@ -28,7 +28,7 @@
 
 ### `comments`
 * `POST /api/photos/:photoId/comments` - write a photo comment
-* `DELETE /api/photos/:photoId/comments/:commentId` - delete a photo comment
+* `DELETE /api/comments/:commentId` - delete a photo comment
 
 ### `follows`
 * `POST /api/follows` - follow user
