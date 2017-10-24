@@ -39,8 +39,6 @@
         follower_ids: [12, 43, 54, 78, 231],
         following_ids: [21, 53, 65, 87, 143],
         followed_by_current_user: false,
-        password_digest: "34gERG34gERHJ344534SDFG",
-        session_token: "h452gRAS42h5w73g"
       },
       7: {
         id: 7,
@@ -51,8 +49,6 @@
         follower_ids: [23, 44, 64, 88, 151],
         following_ids: [21, 35, 45, 77, 193],
         followed_by_current_user: true,
-        password_digest: "AS34534ADSGgADSF3fgs343",
-        session_token: "a4hA32shD426Fhw6"
       }
     },
     likes: {
