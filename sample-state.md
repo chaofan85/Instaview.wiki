@@ -51,30 +51,6 @@
         followed_by_current_user: true,
       }
     },
-    likes: {
-      45: {
-        id: 45,
-        photo_id: 125,
-        liker_id: 66
-      },
-      56: {
-        id: 56,
-        photo_id: 236,
-        liker_id: 12
-      }
-    },
-    follows: {
-      88: {
-        id: 88,
-        follower_id: 436,
-        followee_id: 128
-      },
-      315: {
-        id: 315,
-        follower_id: 76,
-        followee_id: 186
-      }
-    },
     comments: {
       325: {
         id: 325,
