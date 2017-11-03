@@ -1,5 +1,5 @@
 # MVP list
-Instaview, an Instagram clone, is a social media application that allows users to share their photos, like other users' photos and follow the users that they are interested in.
+
 
 ### 1. New account creation, login, and guest/demo login
 
