@@ -3,6 +3,7 @@
 ## Frontend Routes
 
 * ~~`/` - login, signup, or feed index~~
+\s\s
 * `/` - photos index
 * `/login` - login form
 * `/signup` - signup form
