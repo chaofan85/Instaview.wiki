@@ -4,10 +4,6 @@ Instaview, an Instagram clone, is a social media application that allows users t
 ## Link
 [Instaview Heroku](https://instaview-app.herokuapp.com/)
 
-## Technology 
-* Backend: Ruby on Rails
-* Frontend: React/Redux
-
 ## Wiki Category
 * [MVP list](https://github.com/chaofan85/-Instaview/wiki/mvp-list)
 * [Wireframes](https://github.com/chaofan85/-Instaview/wiki/wireframes)
